@@ -792,14 +792,18 @@ footer a{
         justify-content: center;
         align-items: center;
         flex-direction: column;
+
+        padding: 2rem;
     }
 
     #HERO h1{
         font-size: 2rem;
+        text-align: center;
     }
 
     #HERO h3{
         font-size: 1rem;
+        text-align: center;
     }
 
     .ime_sekcije, .opis_sekcije{
